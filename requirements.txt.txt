@@ -1,0 +1,5 @@
+django
+djangorestframework
+django-cors-headers
+
+run "pip install -r requirements.txt" command to recursively install dependencies.
